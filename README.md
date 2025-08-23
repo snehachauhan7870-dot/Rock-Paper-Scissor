@@ -23,3 +23,6 @@ HTML – Game layout and elements
 CSS – Visual design, animations, and responsiveness
 
 JavaScript – Game logic, score handling, and randomization
+
+
+![rockpaperscissor](https://github.com/aaksh33/Rock-Paper-Scissor/blob/main/rockpaperscissor.png)
